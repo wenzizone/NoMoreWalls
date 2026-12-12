@@ -1,0 +1,9 @@
+# Custom IP ranges, one per line. Put this file in the NoMoreWalls repo root
+# as custom-ips.txt. gfwlist-update.sh merges these with the Telegram CIDRs
+# into the StaticIP pbr policy.
+#
+# IPv4 CIDR or a single IPv4 address. Lines starting with # and blank
+# lines are ignored. Duplicates with Telegram ranges are deduped.
+#
+# 203.0.113.0/24
+# 198.51.100.10
