@@ -1,0 +1,14 @@
+# Custom domains, one per line. Put this file in a public GitHub repo
+# (e.g. custom-domains.txt at the repo root), then set CUSTOM_URL in
+# gfwlist-update.sh to its raw URL:
+#   https://raw.githubusercontent.com/<user>/<repo>/main/custom-domains.txt
+#
+# Lines starting with # and blank lines are ignored.
+# Domains already in GFWList are deduped automatically.
+#
+# example.com
+# another.com
+towm85.xyz
+rn252.xyz
+rouman5.com
+kelv47.xyz
